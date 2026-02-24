@@ -1,0 +1,100 @@
+﻿08:39:30.043864 http.c:914              == Info: TLSv1.3 (IN), 
+TLS handshake, Encrypted Extensions (8):
+08:39:30.043864 http.c:914              == Info: TLSv1.3 (IN), 
+TLS handshake, Certificate (11):
+08:39:30.046544 http.c:914              == Info: TLSv1.3 (IN), 
+TLS handshake, CERT verify (15):
+08:39:30.046544 http.c:914              == Info: TLSv1.3 (IN), 
+TLS handshake, Finished (20):
+08:39:30.047556 http.c:914              == Info: TLSv1.3 (OUT), 
+TLS change cipher, Change cipher spec (1):
+08:39:30.047556 http.c:914              == Info: TLSv1.3 (OUT), 
+TLS handshake, Finished (20):
+08:39:30.047556 http.c:914              == Info: SSL connection 
+using TLSv1.3 / TLS_AES_128_GCM_SHA256 / x25519 / id-ecPublicKey
+08:39:30.047556 http.c:914              == Info: ALPN: server 
+accepted h2
+08:39:30.047556 http.c:914              == Info: Server 
+certificate:
+08:39:30.047556 http.c:914              == Info:  subject: 
+CN=github.com
+08:39:30.047556 http.c:914              == Info:  start date: 
+Jan  6 00:00:00 2026 GMT
+08:39:30.047556 http.c:914              == Info:  expire date: 
+Apr  5 23:59:59 2026 GMT
+08:39:30.047556 http.c:914              == Info:  
+subjectAltName: host "github.com" matched cert's "github.com"
+08:39:30.047556 http.c:914              == Info:  issuer: C=GB; 
+O=Sectigo Limited; CN=Sectigo Public Server Authentication CA 
+DV E36
+08:39:30.047556 http.c:914              == Info:  SSL 
+certificate verify ok.
+08:39:30.047556 http.c:914              == Info:   Certificate 
+level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), 
+signed using ecdsa-with-SHA256
+08:39:30.047556 http.c:914              == Info:   Certificate 
+level 1: Public key type EC/prime256v1 (256/128 Bits/secBits), 
+signed using ecdsa-with-SHA384
+08:39:30.047556 http.c:914              == Info:   Certificate 
+level 2: Public key type EC/secp384r1 (384/192 Bits/secBits), 
+signed using ecdsa-with-SHA384
+08:39:30.047556 http.c:914              == Info: Connected to 
+github.com (20.207.73.82) port 443
+08:39:30.047556 http.c:914              == Info: using HTTP/2
+08:39:30.047556 http.c:914              == Info: [HTTP/2] [1] 
+OPENED stream for https://ghp_VLDJIlvc6fGIhBOfXYWDjeTM03KtTo0dE5
+aZ@github.com/Talha3359/oilgasre.git/info/refs?service=git-recei
+ve-pack
+08:39:30.047556 http.c:914              == Info: [HTTP/2] [1] 
+[:method: GET]
+08:39:30.047556 http.c:914              == Info: [HTTP/2] [1] 
+[:scheme: https]
+08:39:30.047556 http.c:914              == Info: [HTTP/2] [1] 
+[:authority: github.com]
+08:39:30.047556 http.c:914              == Info: [HTTP/2] [1] 
+[:path: 
+/Talha3359/oilgasre.git/info/refs?service=git-receive-pack]
+08:39:30.047556 http.c:914              == Info: [HTTP/2] [1] 
+[user-agent: git/2.50.0.windows.1]
+08:39:30.047556 http.c:914              == Info: [HTTP/2] [1] 
+[accept: */*]
+08:39:30.047556 http.c:914              == Info: [HTTP/2] [1] 
+[accept-encoding: deflate, gzip, br, zstd]
+08:39:30.048573 http.c:914              == Info: [HTTP/2] [1] 
+[pragma: no-cache]
+08:39:30.048573 http.c:861              => Send header, 
+0000000198 bytes (0x000000c6)
+08:39:30.048573 http.c:873              => Send header: GET 
+/Talha3359/oilgasre.git/info/refs?service=git-receive-pack 
+HTTP/2
+08:39:30.048573 http.c:873              => Send header: Host: 
+github.com
+08:39:30.048573 http.c:873              => Send header: 
+User-Agent: git/2.50.0.windows.1
+08:39:30.048573 http.c:873              => Send header: Accept: 
+*/*
+08:39:30.048573 http.c:873              => Send header: 
+Accept-Encoding: deflate, gzip, br, zstd
+08:39:30.048573 http.c:873              => Send header: Pragma: 
+no-cache
+08:39:30.048573 http.c:873              => Send header:
+08:39:30.048573 http.c:914              == Info: Request 
+completely sent off
+08:39:30.166282 http.c:914              == Info: TLSv1.3 (IN), 
+TLS handshake, Newsession Ticket (4):
+08:39:30.166282 http.c:914              == Info: TLSv1.3 (IN), 
+TLS handshake, Newsession Ticket (4):
+08:39:30.369505 http.c:861              <= Recv header, 
+0000000013 bytes (0x0000000d)
+08:39:30.369505 http.c:873              <= Recv header: HTTP/2 
+401
+08:39:30.369505 http.c:861              <= Recv header, 
+0000000026 bytes (0x0000001a)
+08:39:30.369505 http.c:873              <= Recv header: server: 
+GitHub-Babel/3.0
+08:39:30.369505 http.c:861              <= Recv header, 
+0000000054 bytes (0x00000036)
+08:39:30.369505 http.c:873              <= Recv header: 
+content-security-policy: default-src 'none'; sandbox
+08:39:30.369505 http.c:861              <= Recv header, 
+0000000041 bytes (0x00000029)

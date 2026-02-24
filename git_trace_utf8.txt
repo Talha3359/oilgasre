@@ -1,0 +1,50 @@
+﻿git : 08:39:28.102917 exec-cmd.c:266          trace: resolved 
+executable dir: C:/Program Files/Git/mingw64/bin
+At line:1 char:83
++ ... BOSE = "1"; git push origin main *> "d:\batch 
+3\oilgasre\git_trace.tx ...
++                 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (08:39:28.102917... 
+   Git/mingw64/bin:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+08:39:28.128880 git.c:476               trace: built-in: git 
+push origin main
+08:39:28.133695 run-command.c:674       trace: run_command: 
+GIT_DIR=.git git remote-https origin https://ghp_VLDJIlvc6fGIhBO
+fXYWDjeTM03KtTo0dE5aZ@github.com/Talha3359/oilgasre.git
+08:39:28.133695 run-command.c:935       trace: start_command: 
+git remote-https origin https://ghp_VLDJIlvc6fGIhBOfXYWDjeTM03Kt
+To0dE5aZ@github.com/Talha3359/oilgasre.git
+08:39:28.159697 exec-cmd.c:266          trace: resolved 
+executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+08:39:28.178873 git.c:774               trace: exec: 
+git-remote-https origin https://ghp_VLDJIlvc6fGIhBOfXYWDjeTM03Kt
+To0dE5aZ@github.com/Talha3359/oilgasre.git
+08:39:28.178873 run-command.c:674       trace: run_command: 
+git-remote-https origin https://ghp_VLDJIlvc6fGIhBOfXYWDjeTM03Kt
+To0dE5aZ@github.com/Talha3359/oilgasre.git
+08:39:28.178873 run-command.c:935       trace: start_command: 
+git-remote-https origin https://ghp_VLDJIlvc6fGIhBOfXYWDjeTM03Kt
+To0dE5aZ@github.com/Talha3359/oilgasre.git
+08:39:28.203628 exec-cmd.c:266          trace: resolved 
+executable dir: C:/Program Files/Git/mingw64/libexec/git-core
+08:39:28.237577 http.c:914              == Info: Couldn't find 
+host github.com in the .netrc file; using defaults
+08:39:29.101715 http.c:914              == Info: Host 
+github.com:443 was resolved.
+08:39:29.101715 http.c:914              == Info: IPv6: (none)
+08:39:29.101715 http.c:914              == Info: IPv4: 
+20.207.73.82
+08:39:29.101715 http.c:914              == Info:   Trying 
+20.207.73.82:443...
+08:39:29.413502 http.c:914              == Info: ALPN: curl 
+offers h2,http/1.1
+08:39:29.413502 http.c:914              == Info: TLSv1.3 (OUT), 
+TLS handshake, Client hello (1):
+08:39:30.043864 http.c:914              == Info:  CAfile: 
+C:/Program Files/Git/mingw64/etc/ssl/certs/ca-bundle.crt
+08:39:30.043864 http.c:914              == Info:  CApath: none
+08:39:30.043864 http.c:914              == Info: TLSv1.3 (IN), 
+TLS handshake, Server hello (2):
